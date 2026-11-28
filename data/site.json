@@ -45,5 +45,7 @@
     "motion": "long opacity/line reveals on scroll, grain overlay, dissolve transitions between pages",
     "signature": "spinning WebGL compact-disc with per-film artwork, index typography with hairline rules"
   },
-  "productions": 10
+  "productions": 12,
+  "productions_note": "10 titles ship a saved detail document; hereditary and ex-machina exist as disc artwork only.",
+  "media_note": "data/productions.json lists each title's media as {archived:[...], referenced:[...]}; archived paths exist under _external/, referenced ones were in the page markup but are not part of the archive."
 }

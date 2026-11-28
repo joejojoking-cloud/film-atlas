@@ -40,9 +40,19 @@ manifest.json             sha256 + byte size for every file in the repo
 ## Data over markup
 
 `data/productions.json` is generated from the saved pages so you can read the catalogue without
-parsing html: `title`, `slug`, `year`, `genre`, `languages`, `runtime`, `directed_by`,
-`written_by`, `starring`, `tagline`, `synopsis`, `media[]`. `data/site.json` describes the boot
-order, the globals the runtime exposes and the type/motion rules that give the thing its look.
+parsing html: 12 titles, each with `title`, `slug`, `page` (null when the title has no detail
+document), `year`, `genre`, `languages`, `runtime`, `directed_by`, `written_by`, `starring`,
+`tagline`, `synopsis`, and `media`:
+
+- `media.archived` — files that ship in this repo, under `_external/` (one disc artwork per title).
+- `media.referenced` — paths the saved pages point at that were not part of the archive
+  (trailer stills, vector marks). Derive those from the disc artwork instead of guessing urls.
+
+10 titles carry a detail document; `hereditary` and `ex-machina` exist as disc artwork only, and
+their credit fields are null on purpose.
+
+`data/site.json` describes the boot order, the globals the runtime exposes, the routes and the
+type/motion rules that give the thing its look.
 
 `manifest.json` lists every file with a hash, so a rebuild can verify it is working from an
 unmodified archive.

@@ -1,8 +1,8 @@
 {
  "name": "film-atlas",
- "version": 1,
+ "version": 2,
  "fileCount": 47,
- "totalBytes": 12766105,
+ "totalBytes": 12768663,
  "files": {
   ".gitattributes": {
    "bytes": 38,
@@ -13,8 +13,8 @@
    "sha256": "cf237c7aff44efbe6e502e645c3e06da03a69d7bdeb43392108ef3348143417e"
   },
   "README.md": {
-   "bytes": 2820,
-   "sha256": "b1595f1bb762046f142fc4c2cf8f61b84cbb30badd5715cb023ead2775c3bcab"
+   "bytes": 3336,
+   "sha256": "f846fb7c69a92309a9f417553a8aca9c0a66503bf5d6005d290fc8bd1d3b7c7d"
   },
   "_astro/ExportPage.DV5vD961.css": {
    "bytes": 167528,
@@ -113,12 +113,12 @@
    "sha256": "74b9a2a0a16dd77aba78d70e4d9e6428a5d9535f058f5f4617ff86692629b41c"
   },
   "data/productions.json": {
-   "bytes": 8620,
-   "sha256": "cd6e8a98c75d7672833b6eaa0faae786f36e59774dbca2ca544b144a0af735ed"
+   "bytes": 10326,
+   "sha256": "f1408dbdcce7891b8ca7ec0b3040d1f7d78e512c5aaa2e4d45a9565f31e851ff"
   },
   "data/site.json": {
-   "bytes": 1704,
-   "sha256": "ed3d5b942504f5e016ac5abf60540145995ea0469527bfa4485753c45fc9fd1a"
+   "bytes": 2040,
+   "sha256": "8d9af0886efe13ca5a2ee3180cf392b9b1c7ebb910a85a6b8520a3c0f2a07776"
   },
   "fonts/PPEiko-Regular.woff2": {
    "bytes": 117028,
