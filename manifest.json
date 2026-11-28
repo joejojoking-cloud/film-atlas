@@ -1,0 +1,196 @@
+{
+ "name": "film-atlas",
+ "version": 1,
+ "fileCount": 47,
+ "totalBytes": 12766105,
+ "files": {
+  ".gitattributes": {
+   "bytes": 38,
+   "sha256": "7e7b418b12112fa8db0d24c73a47deec0351660b31fdcd0dbdfe9d02bae1ce16"
+  },
+  ".gitignore": {
+   "bytes": 10,
+   "sha256": "cf237c7aff44efbe6e502e645c3e06da03a69d7bdeb43392108ef3348143417e"
+  },
+  "README.md": {
+   "bytes": 2820,
+   "sha256": "b1595f1bb762046f142fc4c2cf8f61b84cbb30badd5715cb023ead2775c3bcab"
+  },
+  "_astro/ExportPage.DV5vD961.css": {
+   "bytes": 167528,
+   "sha256": "2381953facfb8a373608c9b172b432040acc6e1e0c2d862ef819575a4c9cb6b6"
+  },
+  "_astro/ExportPage.astro_astro_type_script_index_0_lang.DQlUkOwJ.js": {
+   "bytes": 312,
+   "sha256": "1e60dee5394286d7b71ff633026c414b8486e15c27d7ddfde78d2131106aa5d5"
+  },
+  "_astro/RectAreaLightUniformsLib.DJtkkHJU.js": {
+   "bytes": 247280,
+   "sha256": "a632ceca23c3e66085ea0885e5b8a58221ae5050e94d7a07fbd4ca28e83aa24a"
+  },
+  "_astro/bootstrap.dru0MhUJ.js": {
+   "bytes": 177648,
+   "sha256": "3b35f9503a4f29ce5c82204c9d9588b45b1255bede100344165b6aa0e206ce56"
+  },
+  "_astro/main.qdXy8l6N.js": {
+   "bytes": 263908,
+   "sha256": "16e23061883c30bebb2ed8db4c50cf3718c9013512763cc19fe317bf63b86222"
+  },
+  "_astro/preload-helper.CxFQXtKk.js": {
+   "bytes": 1342,
+   "sha256": "b39ea8a0a9ff7dd6b08f09d4cc161bbfc41f2039d1606fecbaed8f165af4070d"
+  },
+  "_astro/three.module.B1_OyRqk.js": {
+   "bytes": 684230,
+   "sha256": "8925f89a2df5feb4f341e2962ca1473c8830ceca367482afcb0d2cd566d971c1"
+  },
+  "_astro/three.module.CFOTFKy5.js": {
+   "bytes": 12853,
+   "sha256": "2193112313a94202233554a1391c96f7f1fb7aa47ba49667c6ed73b093e16e50"
+  },
+  "_external/media.a24films.invalid/a24/films/backrooms/disc.webp": {
+   "bytes": 184422,
+   "sha256": "ae0e4b8fb8d58cfb93cfad191ee212c0ab3f38bb2fc4c4532eb1deaa3b876f68"
+  },
+  "_external/media.a24films.invalid/a24/films/everything-everywhere-all-at-once/disc.webp": {
+   "bytes": 164254,
+   "sha256": "d57facd72e0969eef1ac4127010a08492ca82ca6339d29b25f58b34e5e71c9eb"
+  },
+  "_external/media.a24films.invalid/a24/films/ex-machina/disc.webp": {
+   "bytes": 132892,
+   "sha256": "7722c0586fc7b108d1cc251c7f3d1500f49af69cd0e0ab4e515933bd2254f261"
+  },
+  "_external/media.a24films.invalid/a24/films/hereditary/disc.webp": {
+   "bytes": 161744,
+   "sha256": "203a47cdc7776faeb29d0a1266a51a79dd7bb94668f10ecfcf9b641243a04f05"
+  },
+  "_external/media.a24films.invalid/a24/films/lady-bird/disc.webp": {
+   "bytes": 142980,
+   "sha256": "b05356470d392f54ce585637aebf3a599a7ac89c26adfb51c3adc5e68b0b084d"
+  },
+  "_external/media.a24films.invalid/a24/films/marty-supreme/disc.webp": {
+   "bytes": 167178,
+   "sha256": "e1819547ff4ffc342f45689af985559128e5928c3ce2dbc983389ce23e92c507"
+  },
+  "_external/media.a24films.invalid/a24/films/the-brutalist/disc.webp": {
+   "bytes": 178346,
+   "sha256": "51da99e273ebe90d35afbefd62a044cfac3ab590c3600b2288d8ab90bcc86fd5"
+  },
+  "_external/media.a24films.invalid/a24/films/the-invite/disc.webp": {
+   "bytes": 138864,
+   "sha256": "1963b549d87da9967a1ac58ace838ff9ebb45104e6b5528fefab91198c6133ca"
+  },
+  "_external/media.a24films.invalid/a24/films/the-smashing-machine/disc.webp": {
+   "bytes": 85820,
+   "sha256": "4210f5b28d0cf28f4a637a0a33ef25d5fa0717e1b3a4a1f9c4e13ac44b76d83b"
+  },
+  "_external/media.a24films.invalid/a24/films/the-zone-of-interest/disc.webp": {
+   "bytes": 132828,
+   "sha256": "fa4111392dd5b2ddd17c361b44a31296d03f0cc3d78c31e8f2eeff7e683a1e93"
+  },
+  "_external/media.a24films.invalid/a24/films/tony/disc.webp": {
+   "bytes": 168126,
+   "sha256": "a46edac3159ce8d935672c1ab74097b722893fe00ebbda586518f9f2488b8a42"
+  },
+  "_external/media.a24films.invalid/a24/films/uncut-gems/disc.webp": {
+   "bytes": 180928,
+   "sha256": "633be432a5a5c3d394ac43e9b4df1a8ed18fe1fbe4a445e5d3c123dca684a62f"
+  },
+  "_preview/config.js": {
+   "bytes": 4063759,
+   "sha256": "a628f0a73107c702733e7d3b38845421971e387d65decf7f7efac9c15e172f33"
+  },
+  "_preview/config_1.js": {
+   "bytes": 4016112,
+   "sha256": "fb7b102a7656deb6f94df63f215565c730752028d3755eb2d5a193220a4faddf"
+  },
+  "_preview/config_2.js": {
+   "bytes": 167304,
+   "sha256": "122f941e687c895299708c6485cb04c72f0ba73f6c586cbbc018fde81de25f8e"
+  },
+  "_preview/runtime.js": {
+   "bytes": 48075,
+   "sha256": "74b9a2a0a16dd77aba78d70e4d9e6428a5d9535f058f5f4617ff86692629b41c"
+  },
+  "data/productions.json": {
+   "bytes": 8620,
+   "sha256": "cd6e8a98c75d7672833b6eaa0faae786f36e59774dbca2ca544b144a0af735ed"
+  },
+  "data/site.json": {
+   "bytes": 1704,
+   "sha256": "ed3d5b942504f5e016ac5abf60540145995ea0469527bfa4485753c45fc9fd1a"
+  },
+  "fonts/PPEiko-Regular.woff2": {
+   "bytes": 117028,
+   "sha256": "47ad778739bbef11b420084c847e92d3aa203c03646d0b4f5820f7e1fb5c0bea"
+  },
+  "fonts/PPMuseum-Regular.woff2": {
+   "bytes": 50500,
+   "sha256": "33b5b280ef97abb1bc99d4b8f5c27165e321fffa6668101602046e6f13d0a29a"
+  },
+  "fonts/PPNeueMontreal-Medium.woff2": {
+   "bytes": 83616,
+   "sha256": "4ded035b308fd286e0ded3d12339f9578e9a412265599bfa3b93a0394e453bca"
+  },
+  "images/favicon.png": {
+   "bytes": 746,
+   "sha256": "87e369d527c48a134ccc6a0a4f544c05aaf194b3434313793c11fbd308f7b5fb"
+  },
+  "images/grid-tile.svg": {
+   "bytes": 601,
+   "sha256": "55a29b0f2cae5f831309583a1baee1355a00bd022d914554d6103f887d5b2e1d"
+  },
+  "images/noise_1noise.avif": {
+   "bytes": 35686,
+   "sha256": "1403b6faefdcaf63323616fc292df9c8fea0e7aa0f54687c744620d6efa02918"
+  },
+  "images/webclip.png": {
+   "bytes": 6693,
+   "sha256": "8c2eba3e37bcf314873c882d36abcc80b1bef1ea00e556d147ef076ba70019d7"
+  },
+  "index.html": {
+   "bytes": 56982,
+   "sha256": "e3cd8faa45c95317e4436caee0d433b68639dd0ebd3ec45fa977e607dafbaba8"
+  },
+  "production/backrooms.bin": {
+   "bytes": 69573,
+   "sha256": "d4ad79be05331e579e6b57fd3c9b15c368e295cd268ca68631c331d55d4153cb"
+  },
+  "production/everything-everywhere-all-at-once.bin": {
+   "bytes": 72566,
+   "sha256": "c8c72d208e710469793dcc68afb13be915412df59c197e1ebb8d5aafe8561c1b"
+  },
+  "production/lady-bird.bin": {
+   "bytes": 72031,
+   "sha256": "44d722eb4dcae671ebbf7c684f92352a24c90513ef4194da2743782269b0a7ad"
+  },
+  "production/marty-supreme.bin": {
+   "bytes": 71517,
+   "sha256": "a5fcac6c46cf3309f6cac9c587fc4994adb642aa39f66e3ac63e976a316dbc44"
+  },
+  "production/the-brutalist.bin": {
+   "bytes": 72642,
+   "sha256": "c92b13d4308ff6b9a97290c967edaf4b37cb671519c144699f97e0ece3ee26a5"
+  },
+  "production/the-invite.bin": {
+   "bytes": 70527,
+   "sha256": "bf42e233fdc067592cd1e16969aefa87540a678a74cc761b2224848df7b3df15"
+  },
+  "production/the-smashing-machine.bin": {
+   "bytes": 69860,
+   "sha256": "8cb5ae776fb7408f80091ea4b15b6e5e88df213e60b16230d640d70e62aac847"
+  },
+  "production/the-zone-of-interest.bin": {
+   "bytes": 69987,
+   "sha256": "47dbdf2e8c8cbf35a54a0dd2f7930a227a0c37b58defcca012fca890353fb807"
+  },
+  "production/tony.bin": {
+   "bytes": 71072,
+   "sha256": "524ff522ac11df0b35a502028812a977aa9bbd404858101b12f00d1b88e66527"
+  },
+  "production/uncut-gems.bin": {
+   "bytes": 72553,
+   "sha256": "00f6377e606628db94b27b4c844278a478c8c896373339a9a26fd003e297247b"
+  }
+ }
+}

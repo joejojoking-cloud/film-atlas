@@ -1,0 +1,49 @@
+{
+  "kind": "static-film-catalogue-archive",
+  "entry": "index.html",
+  "runtime": {
+    "note": "index.html bootstraps four scripts in order; they install an offline asset map, a router and a WebGL layer.",
+    "scripts": [
+      "_preview/config.js",
+      "_preview/config_1.js",
+      "_preview/config_2.js",
+      "_preview/runtime.js"
+    ],
+    "globals": [
+      "__siteArchivePreviewConfig",
+      "__siteArchivePreviewBase",
+      "__siteArchiveWriteHtml",
+      "__siteArchiveOfflineIssues"
+    ],
+    "asset_map": "URL keys -> data URIs / local files under _preview/config*.js"
+  },
+  "routes": {
+    "/": "index.html home grid + WebGL disc",
+    "/production/<slug>": [
+      "production/<slug>.bin (saved HTML document) with its own head, nav and hero"
+    ]
+  },
+  "fonts": [
+    "PPEiko-Regular.woff2",
+    "PPMuseum-Regular.woff2",
+    "PPNeueMontreal-Medium.woff2"
+  ],
+  "folders": {
+    "_astro": "compiled CSS/JS bundles (three.js, GSAP, page scripts)",
+    "_external": "mirrored third-party assets referenced by the archive",
+    "production": "one saved document per film page",
+    "images": "small site-level images",
+    "data": "structured data extracted from the saved pages"
+  },
+  "design": {
+    "palette": "off-white paper (#f4f3f1-ish), near-black ink, no accent colour",
+    "type": {
+      "display": "PP Eiko (serif display)",
+      "ui": "PP Neue Montreal (grotesque, uppercase micro-labels)",
+      "detail": "PP Museum"
+    },
+    "motion": "long opacity/line reveals on scroll, grain overlay, dissolve transitions between pages",
+    "signature": "spinning WebGL compact-disc with per-film artwork, index typography with hairline rules"
+  },
+  "productions": 10
+}

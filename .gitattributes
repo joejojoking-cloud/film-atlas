@@ -1,0 +1,2 @@
+*.bin -text
+_preview/config*.js -text
